@@ -1,0 +1,64 @@
+Liu Yipeng
+
+Career Objective: Aftermarket Data & Algorithms | Production Operations Management (Base)
+
+Phone: 18950080627       Date of Birth: 2004.8.30
+
+Household Registration: Quanzhou           Current Location: Xiamen
+
+Email: lyp_0830@126.com
+
+EDUCATION
+
+Hainan University | 211 | Sep 2022 - Jun 2026
+Data Science & Big Data Technology (Sep 2023 - Jun 2026), Materials Science (Sep 2022 - Jun 2023, major switched after freshman year) | Bachelor | Passed CET-6
+
+Main Courses: Advanced Mathematics (88), Probability & Statistics (97), Algorithm Analysis & Design (83), Data Structures, Python for Big Data Fundamentals, Database Systems, Machine Learning, Big Data Acquisition & Fusion Technology, WEB Technology, NoSQL Database Technology, Neural Networks & Deep Learning, Data Warehousing & Data Mining
+
+Cross-disciplinary Elective Courses: Inorganic Chemistry (93), Analytical Chemistry (84)
+
+CORE COMPETENCIES
+
+English Proficiency: Passed CET-6, with good ability to read and comprehend English technical documentation.
+
+AI Data Analysis Capability: Capable of using Python for data analysis and modeling; experienced in exploring and implementing AI-assisted development workflows: By leveraging the Cline plugin in VSCode to call large language model APIs (Deepseek/Claude), enabling automatic generation of executable code from natural language requirements, automatic dependency library installation, and execution result feedback, forming an efficient development loop of "requirement description → code generation → manual verification".
+
+Database & SQL Skills: Familiar with basic operations and management of mainstream databases such as MySQL and PostgreSQL; proficient in using SQL for complex queries, multi-table joins, and data aggregation analysis; capable of independently completing data extraction and cleaning; understand fundamental principles of relational databases, including normalization, index structures (B+ tree), and ACID transaction properties.
+
+Mathematical Statistics & Chemistry Foundation: Solid foundation in mathematical statistics and probability theory, familiar with the mathematical principles of common statistical methods such as parameter estimation, hypothesis testing, Bayesian methods, and time series analysis; possess background in materials science and electrochemistry, understanding fundamental principles such as the Nernst equation and battery polarization phenomena.
+
+Office Software Skills: Proficient in using Excel, PowerPoint, and other office software for data organization and report presentation.
+
+Communication & Collaboration Skills: Strong team collaboration awareness, able to clearly understand task requirements and cooperate with teams to achieve goals; in student community work, participated in the construction of a "one-stop" student community service center, coordinating with other departments; involved in campus activity planning and on-site execution, responsible for material coordination, venue setup, and order maintenance to ensure smooth event implementation.
+
+INTERNSHIP EXPERIENCE
+
+Xiamen Jinyuan Digital Technology Co., Ltd. | Product Planning Department | Product Assistant | Mar 2026 - Present
+- Participated in functional requirement analysis for the Huiqi Cloud Platform, completed workflow configuration and debugging based on the Dify platform, establishing automated business processes for product inquiry and matching.
+
+Excel Data Processing Automation Project | Mar 2026
+Project Description: Built an automated Excel data processing workflow using AI development tools (Cline + large language model API) for scenarios involving "multi-category quarterly data growth rate calculation and regional data proportion statistics", achieving an end-to-end closed loop of "natural language requirement → code generation → automatic execution → result writing", validating the feasibility and efficiency boundaries of AI-assisted development in data processing scenarios.
+
+Personal Responsibilities:
+• Designed and built an AI collaborative development workflow: Using the Cline plugin to call large language model APIs, transforming natural language descriptions of data processing requirements into executable Python code, and automatically completing the entire process of dependency installation, code execution, and result writing to files.
+• For Excel data calculation scenarios (batch growth rate calculation, proportion statistics), achieved automation from data reading, computation to result writing back to the original file, transforming the intermediate steps of traditional methods that involve manual coding between large models and software into LLM-assisted prompt optimization.
+• Solved key technical issues in practical implementation: Identified and precisely corrected inaccuracies in intermediate steps.
+• Established an efficient development model of "AI-generated code + manual verification/debugging + automatic implementation", systematically summarizing the applicable boundaries and common pitfalls of AI-assisted development.
+
+Project Outcomes:
+• Achieved a paradigm shift from "manual requirement description → manual coding → manual result transfer" to "natural language input → fully automated execution → direct result implementation", compressing completion time for repetitive data processing tasks (e.g., batch growth rate calculation, proportion statistics) from hours to minutes.
+• Successfully processed scenario data: Completed annual growth rate calculations for 13 categories and data proportion statistics for 4 regions in an Excel file, with calculation results accurately written to designated cells, and reliability verified through secondary reading validation.
+• AI Interaction Paradigm Research: Identified and summarized two interaction modes in AI-driven development: Intent Recognition Mode (AI only generates code, suitable for solution exploration) and Task Execution Mode (AI autonomously completes code generation → execution → debugging → implementation, suitable for well-defined tasks, with visualization of code modification areas for quick localization), clarifying AI Agent usage scenarios and exploring the boundaries of AI workflow responsibilities (e.g., manual responses required for file save prompts, file closure) and human-computer division of labor.
+• AI Execution Coordination Mechanism Research: Resolved workflow interruptions caused by conflicting code logic across different parts of the workflow through optimized prompting techniques.
+• Explored the engineering path for AI evolving from "conversational code generation" to "executable task assistant", gaining insights into efficiency improvement potential in AI collaborative development.
+
+CAMPUS EXPERIENCE
+
+Hainan University Student Community Self-Management Committee, Community Management Department | Staff Member | Sep 2022 - Jun 2023
+- Student Community Work: Responsible for community convention development, civilization evaluation, rights protection, and resource management; participated in building Hainan University's "one-stop" student community service center, interfacing with other departments.
+- Community Activities: Participated in campus community activity planning and on-site execution, responsible for activity material transportation, venue setup, and on-site order maintenance; collaborated with the team to ensure full-process activity implementation, honing communication, coordination, and problem-solving abilities.
+
+SELF-EVALUATION
+- Background in big data and chemistry, possessing solid mathematical statistics foundation, logical analysis skills, and chemical knowledge; eager to learn and value practical experience.
+- Habitual in extracting patterns from experiences, keen to explore the logic behind data, and eager to continuously deepen learning in the field of data science for mutual growth.
+- Proactive in communication at work, able to clearly express viewpoints and actively align requirements. Possess good empathy, adept at understanding others' perspectives, accustomed to proactively synchronizing progress at key project milestones to ensure information transparency.

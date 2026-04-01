@@ -1,0 +1,9 @@
+Category,Sample_Size,Mean,Std_Dev,P_Value,Conclusion,Recommendation
+Computer Components,47,74.94,105.8,0.0,右偏态,对数变换 + 移动平均 或 分位数回归
+Cameras,24,66.92,56.48,0.0001,右偏态,对数变换 + 移动平均 或 分位数回归
+Home Entertainment,11,49.27,25.24,0.0183,右偏态,对数变换 + 移动平均 或 分位数回归
+Computer Peripherals,47,81.74,83.15,0.0,右偏态,对数变换 + 移动平均 或 分位数回归
+Portable Electronics,27,74.96,52.24,0.0005,右偏态,对数变换 + 移动平均 或 分位数回归
+PDA/Reference,1,45.0,0.0,,样本量不足,SMA/EWMA (样本量不足)
+SOHO,40,67.4,56.9,0.0,右偏态,对数变换 + 移动平均 或 分位数回归
+Communications,2,53.5,29.5,,样本量不足,SMA/EWMA (样本量不足)
